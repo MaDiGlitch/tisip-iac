@@ -5,6 +5,7 @@ terraform {
       version = "5.13.0"
     }
   }
+  backend "azurerm" {}
 }
 
 provider "azurerm" {
