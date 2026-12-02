@@ -1,3 +1,3 @@
-kortnavn   = "madi"
-project    = "iac-dev"
-location   = "norwayeast"
+kortnavn = "madi"
+project  = "iac-dev"
+location = "norwayeast"
