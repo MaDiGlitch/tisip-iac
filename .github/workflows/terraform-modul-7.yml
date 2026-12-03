@@ -75,3 +75,7 @@ jobs:
             -backend-config="key=modul-7/dev/network.tfstate"
       - run: terraform apply -auto-approve -var-file="dev.tfvars"
 
+concurrency:
+  group: terraform-modul-7-${{ github.ref }}
+  cancel-in-progress: false
+
