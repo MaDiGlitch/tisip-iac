@@ -42,7 +42,7 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     environment: dev
-        steps:
+    steps:
       - uses: actions/checkout@v4
       - uses: Azure/login@v3.1.0
         with:
