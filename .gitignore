@@ -45,3 +45,5 @@ terraform.rc
 # Modul 7 - miljøkonfigurasjon
 !modul-7/dev.tfvars
 !modul-7/prod.tfvars
+!modul-8/dev.tfvars
+!modul-8/prod.tfvars
