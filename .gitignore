@@ -47,3 +47,4 @@ terraform.rc
 !modul-7/prod.tfvars
 !modul-8/dev.tfvars
 !modul-8/prod.tfvars
+modules/**/.terraform.lock.hcl
