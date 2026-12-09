@@ -3,5 +3,5 @@ output "vnet_id" {
 }
 
 output "subnet_id" {
-  value = azurerm_subnet.main.id
+  value = azurerm_subnet.app.id
 }
